@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StockMaster - Dashboard de Gestión</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Iconos de Google Material Symbols para un look moderno -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <!-- BARRA LATERAL DE NAVEGACIÓN -->
+        <aside class="sidebar" id="sidebar" role="navigation" aria-label="Menú principal">
+            <div class="sidebar-brand">
+                <span class="material-symbols-outlined" aria-hidden="true">inventory_2</span>
+                <h2>StockMaster</h2>
+            </div>
+            <nav class="sidebar-menu">
+                <a href="#" class="menu-item active" aria-current="page">
+                    <span class="material-symbols-outlined" aria-hidden="true">dashboard</span>
+                    <span>Panel Principal</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <span class="material-symbols-outlined" aria-hidden="true">box</span>
+                    <span>Productos</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <span class="material-symbols-outlined" aria-hidden="true">analytics</span>
+                    <span>Analítica</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <span class="material-symbols-outlined" aria-hidden="true">group</span>
+                    <span>Usuarios</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <span class="material-symbols-outlined" aria-hidden="true">settings</span>
+                    <span>Configuración</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- ENCABEZADO SUPERIOR -->
+        <header class="header" role="banner">
+            <div class="header-left">
+                <button id="menu-toggle" class="btn-icon" aria-label="Alternar barra lateral" aria-expanded="true">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+                <h1>Bienvenido de nuevo, Administrador</h1>
+            </div>
+            <div class="header-right">
+                <button class="btn-icon" aria-label="Notificaciones">
+                    <span class="material-symbols-outlined">notifications</span>
+                </button>
+                <div class="user-profile">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=60" alt="Foto de perfil del Administrador" class="avatar">
+                    <span class="user-name">Ana Martínez</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- ÁREA PRINCIPAL -->
+        <main class="main-content" id="main-content" role="main">
+            
+            <!-- TARJETAS DE RESUMEN (Flexbox) -->
+            <section class="cards-grid" aria-label="Resumen de métricas">
+                <div class="card" tabindex="0">
+                    <div class="card-icon blue">
+                        <span class="material-symbols-outlined" aria-hidden="true">payments</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Ventas Totales</h3>
+                        <p class="card-value">$14,230.50</p>
+                        <span class="card-trend positive">+12% este mes</span>
+                    </div>
+                </div>
+
+                <div class="card" tabindex="0">
+                    <div class="card-icon green">
+                        <span class="material-symbols-outlined" aria-hidden="true">shopping_cart</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Órdenes Nuevas</h3>
+                        <p class="card-value">342</p>
+                        <span class="card-trend positive">+8% hoy</span>
+                    </div>
+                </div>
+
+                <div class="card" tabindex="0">
+                    <div class="card-icon orange">
+                        <span class="material-symbols-outlined" aria-hidden="true">warning</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Stock Bajo</h3>
+                        <p class="card-value">18 ítems</p>
+                        <span class="card-trend negative">Revisar alertas</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONTENIDO SECUNDARIO: TABLA Y MINI GRÁFICO -->
+            <div class="content-data-layout">
+                
+                <!-- TABLA DE DATOS -->
+                <section class="table-container" aria-label="Productos Recientes">
+                    <div class="table-header">
+                        <h2>Productos Recientes</h2>
+                        <button class="btn-primary">Ver todo</button>
+                    </div>
+                    <div class="responsive-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Producto</th>
+                                    <th scope="col">SKU</th>
+                                    <th scope="col">Precio</th>
+                                    <th scope="col">Estado</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="table-cell-product">
+                                            <span class="material-symbols-outlined" aria-hidden="true">laptop_mac</span>
+                                            <span>MacBook Pro 14"</span>
+                                        </div>
+                                    </td>
+                                    <td>PRO-14-M3</td>
+                                    <td>$1,999.00</td>
+                                    <td><span class="badge success">En Stock</span></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="table-cell-product">
+                                            <span class="material-symbols-outlined" aria-hidden="true">smartphone</span>
+                                            <span>iPhone 15 Pro</span>
+                                        </div>
+                                    </td>
+                                    <td>OPH-15-PR</td>
+                                    <td>$999.00</td>
+                                    <td><span class="badge success">En Stock</span></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="table-cell-product">
+                                            <span class="material-symbols-outlined" aria-hidden="true">headphones</span>
+                                            <span>Sony WH-1000XM5</span>
+                                        </div>
+                                    </td>
+                                    <td>SNY-XM5-B</td>
+                                    <td>$349.99</td>
+                                    <td><span class="badge danger">Agotado</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- GRÁFICO SIMULADO (CSS Puro) -->
+                <section class="chart-container" aria-label="Rendimiento Semanal">
+                    <h2>Rendimiento Semanal</h2>
+                    <div class="bar-chart" aria-hidden="true">
+                        <div class="bar" style="--height: 40%;" data-label="Lun"></div>
+                        <div class="bar" style="--height: 65%;" data-label="Mar"></div>
+                        <div class="bar" style="--height: 50%;" data-label="Mié"></div>
+                        <div class="bar" style="--height: 85%;" data-label="Jue"></div>
+                        <div class="bar" style="--height: 100%;" data-label="Vie"></div>
+                    </div>
+                </section>
+
+            </div>
+
+        </main>
+
+        <!-- FOOTER INFORMATIVO -->
+        <footer class="footer" role="contentinfo">
+            <p>&copy; 2026 StockMaster S.A. Todos los derechos reservados.</p>
+            <p>Versión del Sistema 2.4.1</p>
+        </footer>
+
+    </div>
+
+    <!-- Script para interactividad del menú colapsable -->
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const sidebar = document.getElementById('sidebar');
+
+        menuToggle.addEventListener('click', () => {
+            sidebar.classList.toggle('collapsed');
+            const isCollapsed = sidebar.classList.contains('collapsed');
+            menuToggle.setAttribute('aria-expanded', !isCollapsed);
+        });
+    </script>
+</body>
+</html>
